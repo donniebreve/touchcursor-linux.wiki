@@ -1,4 +1,9 @@
-# 1. Check the journal logs
+# 1. Check the service status
+``` console
+systemctl --user status 'touchcursor*' -all
+```
+
+# 2. Check the journal logs
 ``` console
 journalctl --user-unit touchcursor --since -10m
 ```
@@ -8,7 +13,7 @@ journalctl --user-unit touchcursor --since -10m
 (in console 2): systemctl --user restart touchcursor
 ```
 
-# 2. Try debugging
+# 3. Try debugging
 Go to the project folder
 ``` console
 cd ~/{downloaded path}
